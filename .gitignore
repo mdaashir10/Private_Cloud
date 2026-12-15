@@ -1,0 +1,22 @@
+# secrets
+.env
+*.key
+*.pem
+kubeconfig*
+*.kubeconfig
+
+# VM disks and images
+*.qcow2
+*.img
+*.iso
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
