@@ -4,6 +4,7 @@
 *.pem
 kubeconfig*
 *.kubeconfig
+k3s-lab/
 
 # VM disks and images
 *.qcow2
