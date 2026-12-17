@@ -1,0 +1,11 @@
+#cloud-config
+hostname: __NODE__
+manage_etc_hosts: true
+ssh_pwauth: false
+users:
+  - name: ubuntu
+    shell: /bin/bash
+    sudo: ALL=(ALL) NOPASSWD:ALL
+    lock_passwd: true
+    ssh_authorized_keys:
+      - __SSH_PUBLIC_KEY__

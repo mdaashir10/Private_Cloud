@@ -1,0 +1,18 @@
+<pool type='dir'>
+  <name>k3s</name>
+  <uuid>14dc8a01-85b7-4f06-bd52-2d0b60771660</uuid>
+  <capacity unit='bytes'>50540625920</capacity>
+  <allocation unit='bytes'>7646588928</allocation>
+  <available unit='bytes'>42894036992</available>
+  <source>
+  </source>
+  <target>
+    <path>/var/lib/libvirt/k3s-pool</path>
+    <permissions>
+      <mode>0711</mode>
+      <owner>0</owner>
+      <group>0</group>
+    </permissions>
+  </target>
+</pool>
+

@@ -1,0 +1,13 @@
+<network>
+  <name>k3snet</name>
+  <forward mode='nat'/>
+  <bridge name='virbr-k3s' stp='on' delay='0'/>
+  <ip address='192.168.150.1' netmask='255.255.255.0'>
+    <dhcp>
+      <range start='192.168.150.50' end='192.168.150.99'/>
+      <host mac='52:54:00:15:00:10' name='k3s-cp' ip='192.168.150.10'/>
+      <host mac='52:54:00:15:00:11' name='k3s-w1' ip='192.168.150.11'/>
+      <host mac='52:54:00:15:00:12' name='k3s-w2' ip='192.168.150.12'/>
+    </dhcp>
+  </ip>
+</network>
