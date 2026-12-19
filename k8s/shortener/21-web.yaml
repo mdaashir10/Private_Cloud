@@ -50,7 +50,7 @@ spec:
               app: web
       containers:
         - name: web
-          image: __WEB_IMAGE__
+          image: mdaashir10/shortener-web:0.1.0@sha256:3dbbaaf4cebd1c0a9e7ed9943f82bfbba345a837123ad676861d724dc28c7bbb
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
